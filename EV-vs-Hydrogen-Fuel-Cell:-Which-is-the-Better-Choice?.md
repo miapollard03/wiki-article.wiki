@@ -10,6 +10,9 @@ When the driver brakes or chooses to decelerate the vehicle, EVs use a regenerat
 
 Once the EV has used up all its energy and can no longer go further distances, it's time to recharge. To do this, all you have to do is plug the car into an external power source. Depending on the charger type, which could be either a home outlet, public charger, or a DC charger that is able to restore the battery within an hour span, the time of recharging can vary. Once a vehicle is in a charging state, the vehicle's charger regulates the flow of electricity and manages the battery temperature to ensure safe and efficient charging.
 
+<img width="550" height="315" alt="image" src="https://github.com/user-attachments/assets/990520c1-3762-43e6-b8ad-84a0efb7d299" />
+
+
 ## Operations of Hydrogen Fuel Cell
 Hydrogen fuel cell vehicles (FCEVs) operate using a process that generates electricity on board rather than storing it in large batteries. Instead of relying on a plug-in charging system like EVs, these vehicles carry compressed hydrogen gas in high-pressure tanks. When the car is in an ON state, hydrogen flows from the tank into a fuel cell stack, where it will react with oxygen from the air in an electrochemical process. This reaction produces electricity, heat, and water vapor as byproducts. The electricity generated in the fuel cell is sent to an electric motor, which then is able to accelerate the vehicle.
 
