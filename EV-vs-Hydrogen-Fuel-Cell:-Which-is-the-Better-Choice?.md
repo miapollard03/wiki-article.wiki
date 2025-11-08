@@ -3,8 +3,14 @@
 ## Introduction
 Most energy and power companies have an overarching goal of reaching net-zero emissions by 2030. Transportation accounts for almost 30% of the global greenhouse gas emissions, which has created a strong push for cleaner alternatives for powering our everyday transportation. With that push, we have been exploring several ways to fuel automobiles, but of course, every idea comes with some shortcomings. Out of the seven different ways to fuel an automobile, electric vehicles and hydrogen fuel cells stand out the most and have been taking over the automobile industry lately, especially for those who want to advocate and support getting to the goal of net-zero emissions. These two options have left consumers wondering which one is better for the environment. But that's not the only question they should be having. Although it is important to keep our communities and the world overall less polluted, we also need to think about what are the effects of these two types of fuel are ethically and economically. While both electric vehicles and hydrogen fuel cell vehicles aim to shape the future of clean transportation, electric vehicles currently present a more ethical, economical, and environmentally sustainable solution due to their lower operational costs, higher energy efficiency, broader accessibility, and faster integration with renewable energy sources, whereas hydrogen fuel cell technology is limited by fossil based production, high infrastructure costs, and slower market scalability.
 
+<img width="448" height="491" alt="image" src="https://github.com/user-attachments/assets/6eff1c4d-2ca0-40aa-91a3-d968f9a67473" />
+
+
 ## Operations of EV
 Unlike the traditional gasoline-fueled vehicles, electric vehicles (EVs) rely on an electric motor powered by energy stored in a large lithium-ion battery. When a driver chooses to accelerate, electricity flows from the battery through a device called an inverter, which converts direct current (DC) electricity from the battery to alternating current (AC) electricity, which powers the motor. The motor is then able to drive from point A to point B smoothly and noticeably quiet.
+
+<img width="2152" height="1345" alt="image" src="https://github.com/user-attachments/assets/ec2b7176-b1a3-48ef-810f-76a9cb9c1e0d" />
+
 
 When the driver brakes or chooses to decelerate the vehicle, EVs use a regenerative braking system. This process reverses the motor's function, which turns it into a generator that collects the vehicle's kinetic energy and converts it back into electricity to recharge the battery. This helps extend the driving range as much as possible and improves the efficiency compared to most traditional braking systems that just waste the energy created as heat.
 
@@ -47,25 +53,25 @@ With the comparisons between EVs and FCEVs analyzed in this article, EVs current
 
 
 ## References
-[1]
+[1]U.S. Department of Energy, “Alternative Fuels Data Center: How Do Fuel Cell Electric Vehicles Work Using Hydrogen?,” Energy.gov, 2019. https://afdc.energy.gov/vehicles/how-do-fuel-cell-electric-cars-work
 
-[2]
+[2]U.S. Department of Energy, “Alternative Fuels Data Center: Emissions from Electric Vehicles,” afdc.energy.gov, 2022. https://afdc.energy.gov/vehicles/electric-emissions
 
-[3]
+[3]EPA, “Electric Vehicle Myths,” United States Environmental Protection Agency, Jan. 23, 2025. https://www.epa.gov/greenvehicles/electric-vehicle-myths
 
-[4]
+[4]eia, “Use of energy for transportation in depth - U.S. energy information administration (EIA),” www.eia.gov, Mar. 12, 2024. https://www.eia.gov/energyexplained/use-of-energy/transportation-in-depth.php
 
-[5]
+[5]C. Domonoske, “Their Batteries Hurt the environment, but EVs Still Beat Gas cars. Here’s Why,” NPR, May 09, 2024. https://www.npr.org/2024/05/09/1250212212/ev-batteries-environmental-impact
 
-[6]
+[6]Institute for Energy Research, “Environmental Impacts of lithium-ion Batteries,” Institute for Energy Research, May 11, 2023. https://www.instituteforenergyresearch.org/renewable/environmental-impacts-of-lithium-ion-batteries/
 
-[7]
+[7]S. Aghajan-Eshkevari, S. Azad, M. Nazari-Heris, M. T. Ameli, and S. Asadi, “Charging and Discharging of Electric Vehicles in Power Systems: An Updated and Detailed Review of Methods, Control Structures, Objectives, and Optimization Methodologies,” Sustainability, vol. 14, no. 4, p. 2137, Jan. 2022, doi: https://doi.org/10.3390/su14042137.
 
-[8]
+[8]I. Malabanan, P. S. Lavieri, and I. Mateo-Babiano, “Electric vehicle charging disadvantage: a social justice perspective on charging with implications to accessibility,” Transport Reviews, pp. 1–30, May 2025, doi: https://doi.org/10.1080/01441647.2025.2502879.
 
-[9]
+[9]U.S. Department of Energy, “Alternative Fuels Data Center: How Do All-Electric Cars Work?,” Energy.gov, 2019. https://afdc.energy.gov/vehicles/how-do-all-electric-cars-work
 
-[10]
+[10]O. US EPA, “Sources of Greenhouse Gas Emissions,” US EPA, Dec. 29, 2015. https://19january2021snapshot.epa.gov/ghgemissions/sources-greenhouse-gas-emissions_.html
 
 Word Count: 1751
 
