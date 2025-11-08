@@ -18,14 +18,14 @@ FCEVs also include a small lithium-ion battery that sores electricity from the f
 Refueling an FCEV is like filling up a gasoline traditional vehicle where the driver will pull into a hydrogen station, connect the nozzle to the fuel tank, and begin to fill up the tank for three to five minutes. Each full tank typically provides as range of 300 to 400 miles (this is dependent on the make and model). The hydrogen used for fuel is produced from natural gas through a process called steam-methane reforming, this in which emits carbon dioxide. Clean operations are dependent on "green hydrogen", which is produced using renewable electricity to split water molecules into hydrogen and oxygen via electrolysis.
 
 ## Ethical Differences
-### Resources Extraction & Mining
-type here...
+### i. Resources Extraction & Mining
+One of the most pressing ethical concerns surrounding both EVs and FCEVs is the issue of resource extraction. The materials that make these technologies possible often come at a human environmental cost. EVs rely heavily on lithium, cobalt, and nickel, which are essential for battery production. Unfortunately, cobalt mining in the Democratic Republic of Congo has been repeatedly linked to child labor, dangerous working conditions, and toxic waste disposal which raises serious concern for human rights. FCEVs face a similar impact with its reliance on platinum catalysts. This is primarily mined in South Africa under conditions that pose risks to the working miners and the communties nearby. With both EV and FCEV both having these dependencies, it highlights a difficult truth to swallow which is that even the marketed "green" technologies can perpetuate exploitation and environmental harm. True sustainability requires ensuring that energy innovations do not come at the expense of vulnerable communities and workers.
 
-### Energy Source (Upstream Production Emissions)
-type here...
+### ii. Energy Source (Upstream Production Emissions)
+Another major ethical issue occurs in how each vehicle's energy is produced. A technology's environmental morality depends not on just the tailpipe emissions, but on the cleanliness of its fuel source. Both EV and FCEV risk greenwashing if their upstream emissions are ignored. Electric vehicles can be powered by renewable electricity from solar or wind energy, but in regions where the grid still depends on coal or natural gas, their operation indirectly produces carbon dioxide and particulate pollution. Hydrogen fuel cell vehicles face a worse ethical obstacle where more than 90% of hydrogen today is "grey" hydrogen, meaning that it is created from natural gas through processes that release large amounts of carbon dioxide (sometimes even more than traditional gasoline). Presenting these vehicles on the market as "zero-emission" while depending on fossil energy would be false advertisement and distorts our estimation of climate progress over time. Overall, this is misleading to the public and transparency and honesty of sourcing is important to consumers and policy makers to know what "clean" truly means in terms of energy while adjusting those estimations of achieving "net zero-emissions" accordingly.
 
-### Accessibility & Equity in Infrastructure
-type here...
+### iii. Accessibility & Equity in Infrastructure
+AN ethical responsibility also go to who has access to clean transportation. While both EVs and FCEVs promise a sustainable future, their current infrastructure distribution raises concerns with equity and exclusion. EV charging stations are growing rapidly, but they are concentrated in urban and more affulent areas making it harder for those who live in less affulent areas to be served the same resources. This is even more pronouced with hydrogen fuel cell vehicles whose refueling stations are very limited. They are primarly located in California, Japan, and parts of Europe which leaves any other region at a disadvantge with no access at all. This inequitable distribution create a divide truing "clean" transportation into a privilege rather than a right. The success of sustainable technology should be measured not only by its innovation, but also by its inclusivity.
 
 ## Economical Differences
 type here...
@@ -56,4 +56,6 @@ type here...
 [9]
 
 [10]
+
+Word Count: 
 
