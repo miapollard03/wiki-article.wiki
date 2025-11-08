@@ -13,6 +13,8 @@ Once the EV has used up all its energy and can no longer go further distances, i
 ## Operations of Hydrogen Fuel Cell
 Hydrogen fuel cell vehicles (FCEVs) operate using a process that generates electricity on board rather than storing it in large batteries. Instead of relying on a plug-in charging system like EVs, these vehicles carry compressed hydrogen gas in high-pressure tanks. When the car is in an ON state, hydrogen flows from the tank into a fuel cell stack, where it will react with oxygen from the air in an electrochemical process. This reaction produces electricity, heat, and water vapor as byproducts. The electricity generated in the fuel cell is sent to an electric motor, which then is able to accelerate the vehicle.
 
+<img width="2152" height="1235" alt="image" src="https://github.com/user-attachments/assets/204c6bf5-eeea-4aae-a8d4-9f454137bb02" />
+
 FCEVs also include a small lithium-ion battery that stores electricity from the fuel cell and captures energy during regenerative braking processes similar to EVs. This is included to manage energy demands and provide extra power during acceleration and ensure smooth, efficient performance.
 
 Refueling an FCEV is like filling up a traditional gasoline vehicle, where the driver will pull into a hydrogen station, connect the nozzle to the fuel tank, and begin to fill up the tank for three to five minutes. Each full tank typically provides a range of 300 to 400 miles (this is dependent on the make and model). The hydrogen used for fuel is produced from natural gas through a process called steam-methane reforming, which emits carbon dioxide. Clean operations are dependent on "green hydrogen", which is produced using renewable electricity to split water molecules into hydrogen and oxygen via electrolysis.
@@ -62,5 +64,5 @@ With the comparisons between EVs and FCEVs analyzed in this article, EVs current
 
 [10]
 
-Word Count: 
+Word Count: 1751
 
