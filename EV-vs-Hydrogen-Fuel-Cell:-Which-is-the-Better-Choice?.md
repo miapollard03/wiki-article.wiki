@@ -18,6 +18,13 @@ FCEVs also include a small lithium-ion battery that sores electricity from the f
 Refueling an FCEV is like filling up a gasoline traditional vehicle where the driver will pull into a hydrogen station, connect the nozzle to the fuel tank, and begin to fill up the tank for three to five minutes. Each full tank typically provides as range of 300 to 400 miles (this is dependent on the make and model). The hydrogen used for fuel is produced from natural gas through a process called steam-methane reforming, this in which emits carbon dioxide. Clean operations are dependent on "green hydrogen", which is produced using renewable electricity to split water molecules into hydrogen and oxygen via electrolysis.
 
 ## Ethical Differences
+### Resources Extraction & Mining
+type here...
+
+### Energy Source (Upstream Production Emissions)
+type here...
+
+### Accessibility & Equity in Infrastructure
 type here...
 
 ## Economical Differences
